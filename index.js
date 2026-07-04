@@ -1,6 +1,4 @@
 
-
-
 const title = document.getElementById("title");
 title.textContent = "Салам дуйно"
 title.textContent = "Привет,!";
